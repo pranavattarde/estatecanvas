@@ -1,8 +1,10 @@
 # EstateCanvas — Property Post Maker
 
-**EstateCanvas** is a responsive, production-ready web application designed for real estate agents to instantly generate beautifully designed, social-media-ready 1080×1080 property advertisement cards from four simple inputs.
+EstateCanvas turns four property details into a square marketing card. Choose a template, preview the design, and export a high-resolution PNG.
 
 Built by **Pranav Attarde**.
+
+**[Try EstateCanvas](https://estatecanvas.vercel.app)**
 
 ---
 
@@ -21,7 +23,7 @@ Built by **Pranav Attarde**.
 - **Smart Highlight Parsing**: Multi-separator support (`·`, `•`, `|`, commas, spaced hyphens/slashes) rendering clean visual chips.
 - **Fluid Layout**: Precision container queries and responsive design scaling smoothly from mobile (~360px) to wide 4K screens.
 - **High-Resolution PNG Export**: 3× pixel ratio (~3240×3240 px) export using `html-to-image` for crisp social media sharing.
-- **Zero-Dependency Architecture**: Pure React, Vite, vanilla CSS, and Lucide icons.
+- **Frontend** uses React, Vite, CSS, Lucide icons, and html-to-image.
 
 ---
 
@@ -58,7 +60,7 @@ It converts the same four required property fields into a full marketing kit:
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <repository-url>
+git clone https://github.com/pranavattarde/estatecanvas.git
 cd Mani-Group
 npm install
 ```
